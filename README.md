@@ -12,6 +12,7 @@ A reusable React/Vite prospect-site template for lawn care, landscaping, and tre
 - Edit `index.html` for page title, meta description, and LocalBusiness schema.
 - Edit `public/llms.txt` for AI-crawlable business facts.
 - Edit `public/services/*.html` for dedicated SEO service-page stubs.
+- Edit `report/lawncare-tree-service-audit-template.html` for the matching prospect audit report.
 
 ## Run
 
